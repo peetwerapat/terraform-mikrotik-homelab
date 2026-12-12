@@ -1,4 +1,4 @@
-/ip address add address=192.168.88.1/24 interface=ether5
+/ip address add address=192.168.99.1/24 interface=ether5
 /certificate add name=self-signed common-name=mikrotik-sign-self-signed
 /certificate sign self-signed
 /ip service enable www-ssl
